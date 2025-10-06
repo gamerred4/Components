@@ -1,0 +1,10 @@
+/vendor/
+/node_modules/
+.env
+.DS_Store
+*.log
+*.cache
+.vscode/
+.idea/
+composer.lock
+package-lock.json
